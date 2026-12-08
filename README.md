@@ -1,5 +1,12 @@
 # 메이플스토리 어빌리티 기대 비용 계산기
 
+> [!IMPORTANT]
+> 이 저장소는 [maple-calculator](https://github.com/maple-analyzer/maple-calculator)로 옮겼어요. 여기는 더 이상 고치지 않아요.
+>
+> - 웹에서 바로 쓰기: <https://maple-analyzer.github.io/maple-calculator/>
+> - 새 버전 받기: [Releases](https://github.com/maple-analyzer/maple-calculator/releases)
+> - 어빌리티 계산기 문서: [crates/ability](https://github.com/maple-analyzer/maple-calculator/blob/main/crates/ability/README.md)
+
 레전드리 어빌리티에서 원하는 옵션을 띄울 때까지 명성치와 메소가 평균 얼마나 드는지, 그리고 매번 무엇을 잠가야 가장 싸게 끝나는지 알려 줘요.
 
 ## 잠금 도우미
